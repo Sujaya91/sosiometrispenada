@@ -2,9 +2,39 @@
 <html lang="id">
 <head>
   <meta charset="UTF-8">
-  <title>Aplikasi GAS</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aplikasi Web App</title>
+  <style>
+    /* Reset CSS penuh */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden; /* Mencegah kemunculan dua scrollbar */
+      background-color: #ffffff;
+    }
+
+    /* Iframe mengambil 100% lebar dan tinggi viewport */
+    iframe {
+      width: 100%;
+      height: 100vh;
+      border: none;
+      display: block;
+    }
+  </style>
 </head>
 <body>
-  <iframe src="https://script.google.com/macros/s/AKfycbzG2YsatmjfkAYNPbozP4ZzQALuMkeuB8hMIulh1_otSx-XHERq0ghTDMcvltpi-ZIA/exec" width="100%" height="100vh" frameborder="0"></iframe>
+
+  <iframe 
+    src="https://script.google.com/macros/s/AKfycbzG2YsatmjfkAYNPbozP4ZzQALuMkeuB8hMIulh1_otSx-XHERq0ghTDMcvltpi-ZIA/exec" 
+    allow="geolocation; microphone; camera; clipboard-write; autoplay;" 
+    allowfullscreen>
+  </iframe>
+
 </body>
 </html>
